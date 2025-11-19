@@ -1,0 +1,5 @@
+{
+  "name": "Pocket DAW",
+  "description": "A mobile-first Digital Audio Workstation in your pocket. Create beats and melodies with a built-in synthesizer and drum machine.",
+  "requestFramePermissions": []
+}
